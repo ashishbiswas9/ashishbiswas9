@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Ashish Biswas 👋
 
-<!--
-**ashishbiswas9/ashishbiswas9** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+📍 **Location:** Hoshangabad (Narmadapuram), MP, India  
+🎥 **Focus:** Vlog & Lifestyle | Tech Enthusiast  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🌐 Connect With Me:
+- 🌐 **Website:** [ashishbiswashoshangabad.wordpress.com](https://ashishbiswashoshangabad.wordpress.com/)
+- 📸 **Instagram:** [@ashish_biswas9](https://instagram.com/ashish_biswas9)
+- ▶️ **YouTube:** [@ashish_Biswas9](https://youtube.com/@ashish_Biswas9)
+- 🐦 **X (Twitter):** [@Ashish_Biswas9](https://x.com/Ashish_Biswas9)
+
+---
+
+### 📱 Projects:
+- 🚀 **[Ashish Biswas Android App](https://github.com/ashishbiswas9/AshishBiswas)**
